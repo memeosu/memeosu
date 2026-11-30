@@ -1,106 +1,62 @@
-<p align="left">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&color=66CCFF&width=435&lines=Hey+there%2C+I'm+Jeremy!;CS+Undergrad+%40+SIT-DigiPen" />
-</p>
+## Hi, I'm Jeremy 👋
 
----
-<p align="center">
-  <b>Computer Science Undergrad @ Singapore Institute of Technology (DigiPen) · Graduating 2027</b><br>
-  <b>Incoming Software Engineering Intern @ DHL Express Singapore</b><br>
-  Interested in <b>Full Stack Development, Artificial Intelligence, ML and Automation</b>
-</p>
+Full Stack Developer in Singapore. Computer Science at SIT and DigiPen, graduating in 2027.
+Currently a software engineering intern at DHL Express, and open to 2027 graduate roles.
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/jeremy-lim-ting-jie/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  &nbsp;
-  <a href="https://docs.google.com/document/d/1KFYgY5P694MgQ6BDZal4qrao9yXB5ZKP/export?format=pdf"><img src="https://img.shields.io/badge/Resume-FF5722?style=for-the-badge&logo=adobe-acrobat-reader&logoColor=white" /></a>
-</p>
+[Portfolio](https://jeremylimtingjie.vercel.app) · [LinkedIn](https://www.linkedin.com/in/jeremy-lim-ting-jie/) · [Resume](https://docs.google.com/document/d/1KFYgY5P694MgQ6BDZal4qrao9yXB5ZKP/export?format=pdf)
 
----
+<br>
 
-### 🛠️ Technical Stack
+### Projects
 
-#### 📂 Languages & Databases
-<p align="left">
-  <img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=c-sharp&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQL-CC2927?style=flat-square&logo=sqlite&logoColor=white"/>
-</p>
-
-#### 🎮 Graphics & Math
-<p align="left">
-  <img src="https://img.shields.io/badge/OpenGL-FFFFFF?style=flat-square&logo=opengl&logoColor=5586A4"/>
-  <img src="https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
-</p>
-
-#### 🔧 Tools & Workflow
-<p align="left">
-  <img src="https://img.shields.io/badge/Git-F05033?style=flat-square&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CMake-064F8C?style=flat-square&logo=cmake&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white"/>
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Visual_Studio-5C2D91?style=flat-square&logo=visual-studio&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=flat-square&logo=android-studio&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Cursor-000000?style=flat-square&logoColor=white"/>
-</p>
-
----
-
-### 📂 Featured Projects
-
-<table align="center">
+<table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://www.youtube.com/watch?v=80Zm17kzVJ8">
-        <img src="https://img.youtube.com/vi/80Zm17kzVJ8/hqdefault.jpg" width="100%" alt="Machina"/>
-      </a>
-      <br />
-      <b>Machina (Ermine Engine)</b><br>
-      <i>3D First-Person Puzzle Shooter built on a custom C++/OpenGL engine.</i>
+      <a href="https://poker-equity-engine.vercel.app"><img src="assets/poker-odds-lab.jpg" alt="Poker Odds Lab showing aces against kings" width="100%"></a>
+      <h4>Poker Odds Lab</h4>
+      Poker odds, hand charts and game-theory solvers, plus heads-up and private tables with friends through Telegram.
       <br><br>
-      <b>C++ • C# • OpenGL</b>
+      <sub>TypeScript · Next.js · Python · FastAPI · PostgreSQL</sub>
+      <br>
+      <a href="https://poker-equity-engine.vercel.app">Live site</a> · <a href="https://jeremylimtingjie.vercel.app/projects/poker-odds-lab">Case study</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://www.youtube.com/watch?v=MMsvoTIUfz8">
-        <img src="https://img.youtube.com/vi/MMsvoTIUfz8/hqdefault.jpg" width="100%" alt="GoopOnTheGo"/>
-      </a>
-      <br />
-      <b>GoopOnTheGo</b><br>
-      <i>AR-inspired creature collection app using native Android and GPS APIs.</i>
+      <a href="https://github.com/memeosu/FutMorning"><img src="assets/futmorning.gif" alt="FutMorning sending a match report in Telegram" width="100%"></a>
+      <h4>FutMorning</h4>
+      A Telegram bot that sends your team's match report and highlights by breakfast. Built because Real Madrid kicks off between 1 and 5am in Singapore.
       <br><br>
-      <b>Java • Android Studio • GPS API</b>
+      <sub>Python · Pillow · Cloudflare Workers · D1 · GitHub Actions</sub>
+      <br>
+      <a href="https://github.com/memeosu/FutMorning">Source</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://www.youtube.com/watch?v=oOXxqHgNPCw">
-        <img src="https://img.youtube.com/vi/oOXxqHgNPCw/0.jpg" width="100%" alt="Multiroids"/>
-      </a>
-      <br />
-      <b>Asteroid Shooter — Multiroids</b><br>
-      <i>Multiplayer reimagining with 4-player UDP synchronization via Winsock.</i>
+      <a href="https://www.youtube.com/watch?v=80Zm17kzVJ8"><img src="assets/machina.jpg" alt="Machina game poster" width="100%"></a>
+      <h4>Ermine Engine</h4>
+      Our student team's 3D engine and editor, and Machina, the game we made with it. I worked on rendering.
       <br><br>
-      <b>C • C++ • UDP Networking</b>
+      <sub>C++ · OpenGL · GLSL · ImGui</sub>
+      <br>
+      <a href="https://www.youtube.com/watch?v=80Zm17kzVJ8">Game video</a> · <a href="https://jeremylimtingjie.vercel.app/projects/ermine-engine">Case study</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://www.youtube.com/watch?v=RSJg_MyDDfg">
-        <img src="https://img.youtube.com/vi/RSJg_MyDDfg/hqdefault.jpg" width="100%" alt="Pathfinding"/>
-      </a>
-      <br />
-      <b>Pathfinding Optimization</b><br>
-      <i>Heuristic search algorithm benchmarking across complex graph structures.</i>
+      <a href="https://jeremylimtingjie.vercel.app/projects/wafer-lot-monitor"><img src="assets/wafer-lot-monitor.jpg" alt="Wafer Lot Monitor dashboard" width="100%"></a>
+      <h4>Wafer Lot Monitor</h4>
+      Flags semiconductor lots to hold from public wafer-map data. Catches 71% of failing lots at 70% precision.
       <br><br>
-      <b>C++ • Algorithms • Performance Analysis</b>
+      <sub>Python · pandas · scikit-learn · SQLite · Streamlit</sub>
+      <br>
+      <a href="https://jeremylimtingjie.vercel.app/projects/wafer-lot-monitor">Case study</a>
     </td>
   </tr>
 </table>
 
----
+<br>
 
-<p align="center">
-  <i>Open to collaborating on Artificial Intelligence, Machine Learning, Data and Automation projects. Feel free to reach out to me!</i>
-</p>
+### Tools I use
+
+**Languages** &nbsp; C# · TypeScript · Python · C/C++ · SQL · GLSL<br>
+**Web** &nbsp; React · Next.js · .NET · FastAPI · Node.js · Tailwind CSS<br>
+**Data** &nbsp; PostgreSQL · SQL Server · SQLite · pandas · scikit-learn<br>
+**Infra** &nbsp; Docker · AWS · Vercel · Cloudflare Workers · GitHub Actions
