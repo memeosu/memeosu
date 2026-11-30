@@ -32,7 +32,7 @@ Currently a software engineering intern at DHL Express, and open to 2027 graduat
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://www.youtube.com/watch?v=80Zm17kzVJ8"><img src="assets/machina.jpg" alt="Machina game poster" width="100%"></a>
+      <a href="https://www.youtube.com/watch?v=80Zm17kzVJ8"><img src="assets/ermine-engine.gif" alt="Clips from the Machina trailer" width="100%"></a>
       <h4>Ermine Engine</h4>
       Our student team's 3D engine and editor, and Machina, the game we made with it. I worked on rendering.
       <br><br>
