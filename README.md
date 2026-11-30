@@ -1,7 +1,8 @@
-## Hi, I'm Jeremy 👋
+## Hey, I'm Jeremy
 
-Full Stack Developer in Singapore. Computer Science at SIT and DigiPen, graduating in 2027.
-Currently a software engineering intern at DHL Express, and open to 2027 graduate roles.
+Full Stack Developer in Singapore. Currently a software engineering intern @ DHL Express. 
+
+Final year CS student at SIT-DigiPen, and open to 2027 graduate roles.
 
 [Portfolio](https://jeremylimtingjie.vercel.app) · [LinkedIn](https://www.linkedin.com/in/jeremy-lim-ting-jie/) · [Resume](https://docs.google.com/document/d/1KFYgY5P694MgQ6BDZal4qrao9yXB5ZKP/export?format=pdf)
 
