@@ -12,7 +12,7 @@ Currently a software engineering intern at DHL Express, and open to 2027 graduat
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://poker-equity-engine.vercel.app"><img src="assets/poker-odds-lab.jpg" alt="Poker Odds Lab showing aces against kings" width="100%"></a>
+      <a href="https://poker-equity-engine.vercel.app"><img src="assets/poker-odds-lab.gif" alt="Poker Odds Lab trailer: odds, heads-up play, hand review, private tables, charts and solvers" width="100%"></a>
       <h4>Poker Odds Lab</h4>
       Poker odds, hand charts and game-theory solvers, plus heads-up and private tables with friends through Telegram.
       <br><br>
