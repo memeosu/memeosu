@@ -24,7 +24,7 @@ Final year CS student at SIT-DigiPen, and open to 2027 graduate roles.
     <td width="50%" valign="top">
       <a href="https://github.com/memeosu/FutMorning"><img src="assets/futmorning.gif" alt="FutMorning sending a match report in Telegram" width="100%"></a>
       <h4>FutMorning</h4>
-      A Telegram bot that sends your team's match report and highlights by breakfast. Built because Real Madrid kicks off between 1 and 5am in Singapore.
+      A Telegram bot that sends your favourite football team's match report and highlights delivered to you before you wake up. Breakfast in bed has never been better.
       <br><br>
       <sub>Python · Pillow · Cloudflare Workers · D1 · GitHub Actions</sub>
       <br>
@@ -35,11 +35,11 @@ Final year CS student at SIT-DigiPen, and open to 2027 graduate roles.
     <td width="50%" valign="top">
       <a href="https://www.youtube.com/watch?v=80Zm17kzVJ8"><img src="assets/ermine-engine.gif" alt="Clips from the Machina trailer" width="100%"></a>
       <h4>Ermine Engine</h4>
-      Our student team's 3D engine and editor, and Machina, the game we made with it. I worked on rendering.
+      Our 3D engine and editor, and Machina, the game we made with it. I worked on the graphics/rendering engine.
       <br><br>
       <sub>C++ · OpenGL · GLSL · ImGui</sub>
       <br>
-      <a href="https://www.youtube.com/watch?v=80Zm17kzVJ8">Game video</a> · <a href="https://jeremylimtingjie.vercel.app/projects/ermine-engine">Case study</a>
+      <a href="https://www.youtube.com/watch?v=80Zm17kzVJ8">Game video</a> · <a href="https://github.com/kirroko/Ermine-Engine">Source Code</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://jeremylimtingjie.vercel.app/projects/wafer-lot-monitor"><img src="assets/wafer-lot-monitor.jpg" alt="Wafer Lot Monitor dashboard" width="100%"></a>
