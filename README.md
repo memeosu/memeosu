@@ -19,7 +19,7 @@ Final year CS student at SIT-DigiPen, and open to 2027 graduate roles.
       <br><br>
       <sub>TypeScript · Next.js · Python · FastAPI · PostgreSQL</sub>
       <br>
-      <a href="https://poker-equity-engine.vercel.app">Live site</a> · <a href="https://jeremylimtingjie.vercel.app/projects/poker-odds-lab">Case study</a>
+      <a href="https://poker-equity-engine.vercel.app">Live site</a> · <a href="https://github.com/memeosu/poker-equity-engine">Source Code</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/memeosu/FutMorning"><img src="assets/futmorning.gif" alt="FutMorning sending a match report in Telegram" width="100%"></a>
@@ -28,7 +28,7 @@ Final year CS student at SIT-DigiPen, and open to 2027 graduate roles.
       <br><br>
       <sub>Python · Pillow · Cloudflare Workers · D1 · GitHub Actions</sub>
       <br>
-      <a href="https://github.com/memeosu/FutMorning">Source</a>
+      <a href="https://github.com/memeosu/FutMorning">Source Code</a>
     </td>
   </tr>
   <tr>
