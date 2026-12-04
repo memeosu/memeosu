@@ -13,15 +13,15 @@ Final year CS student at SIT-DigiPen, and open to 2027 graduate roles.
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://poker-equity-engine.vercel.app"><img src="assets/poker-odds-lab.gif" alt="Poker Odds Lab demo: play with friends, ask the hand coach, study with the engine" width="100%"></a>
-      <h4>Poker Odds Lab</h4>
+      <a href="https://poker-equity-engine.vercel.app"><img src="assets/royai-flush.gif" alt="RoyAI Flush demo: play with friends, ask the hand coach, study with the engine" width="100%"></a>
+      <h4>RoyAI Flush</h4>
       Poker odds, hand charts and game-theory solvers, plus heads-up and private tables with friends through Telegram.
       <br><br>
       An AI hand coach explains your finished hands. It runs the poker engine as tools instead of guessing numbers, and cites a RAG knowledge base found by hybrid BM25 and pgvector search. An eval harness measures it: unsupported citations cut from 7.4% to 0.8%, and no hidden cards leaked across 2,280 answers.
       <br><br>
       <sub>TypeScript · Next.js · Python · FastAPI · PostgreSQL · pgvector · LLM tool calling · RAG</sub>
       <br>
-      <a href="https://poker-equity-engine.vercel.app">Live site</a> · <a href="https://github.com/memeosu/poker-equity-engine">Source Code</a>
+      <a href="https://poker-equity-engine.vercel.app">Live site</a> · <a href="https://github.com/memeosu/royai-flush">Source Code</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/memeosu/FutMorning"><img src="assets/futmorning.gif" alt="FutMorning sending a match report in Telegram" width="100%"></a>
