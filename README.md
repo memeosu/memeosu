@@ -17,7 +17,9 @@ Final year CS student at SIT-DigiPen, and open to 2027 graduate roles.
       <h4>Poker Odds Lab</h4>
       Poker odds, hand charts and game-theory solvers, plus heads-up and private tables with friends through Telegram.
       <br><br>
-      <sub>TypeScript · Next.js · Python · FastAPI · PostgreSQL</sub>
+      An AI hand coach explains your finished hands. It runs the poker engine as tools instead of guessing numbers, and cites a RAG knowledge base found by hybrid BM25 and pgvector search. An eval harness measures it: unsupported citations cut from 7.4% to 0.8%, and no hidden cards leaked across 2,280 answers.
+      <br><br>
+      <sub>TypeScript · Next.js · Python · FastAPI · PostgreSQL · pgvector · LLM tool calling · RAG</sub>
       <br>
       <a href="https://poker-equity-engine.vercel.app">Live site</a> · <a href="https://github.com/memeosu/poker-equity-engine">Source Code</a>
     </td>
