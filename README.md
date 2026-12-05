@@ -13,7 +13,7 @@ Final year CS student at SIT-DigiPen, and open to 2027 graduate roles.
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://poker-equity-engine.vercel.app"><img src="assets/suited.gif" alt="Suited demo: play with friends, ask the hand coach, study with the engine" width="100%"></a>
+      <a href="https://suited-ai.vercel.app"><img src="assets/suited.gif" alt="Suited demo: play with friends, ask the hand coach, study with the engine" width="100%"></a>
       <h4>Suited</h4>
       Poker odds, hand charts and game-theory solvers, plus heads-up and private tables with friends through Telegram.
       <br><br>
@@ -21,7 +21,7 @@ Final year CS student at SIT-DigiPen, and open to 2027 graduate roles.
       <br><br>
       <sub>TypeScript · Next.js · Python · FastAPI · PostgreSQL · pgvector · LLM tool calling · RAG</sub>
       <br>
-      <a href="https://poker-equity-engine.vercel.app">Live site</a> · <a href="https://github.com/memeosu/suited">Source Code</a>
+      <a href="https://suited-ai.vercel.app">Live site</a> · <a href="https://github.com/memeosu/suited">Source Code</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/memeosu/FutMorning"><img src="assets/futmorning.gif" alt="FutMorning sending a match report in Telegram" width="100%"></a>
