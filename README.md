@@ -15,9 +15,9 @@ Final year CS student at SIT-DigiPen, and open to 2027 graduate roles.
     <td width="50%" valign="top">
       <a href="https://suited-ai.vercel.app"><img src="assets/suited.gif" alt="Suited demo: play with friends, ask the hand coach, study with the engine" width="100%"></a>
       <h4>Suited</h4>
-      Poker odds, hand charts and game-theory solvers, plus heads-up and private tables with friends through Telegram.
+      Find out why you lost the pot. An AI coach reviews your finished hands, gets every number by running the poker engine as tools, and cites a RAG knowledge base found by hybrid BM25 and pgvector search. An eval harness measures it: unsupported citations cut from 7.4% to 0.8%, and no hidden cards leaked across 2,280 answers.
       <br><br>
-      An AI hand coach explains your finished hands. It runs the poker engine as tools instead of guessing numbers, and cites a RAG knowledge base found by hybrid BM25 and pgvector search. An eval harness measures it: unsupported citations cut from 7.4% to 0.8%, and no hidden cards leaked across 2,280 answers.
+      The same engine runs the odds calculator, hand charts and game-theory solvers, plus play-money tables against the computer or with friends through Telegram.
       <br><br>
       <sub>TypeScript · Next.js · Python · FastAPI · PostgreSQL · pgvector · LLM tool calling · RAG</sub>
       <br>
