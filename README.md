@@ -4,7 +4,7 @@ Full Stack Developer in Singapore. Currently a software engineering intern @ DHL
 
 Final year CS student at SIT-DigiPen, and open to 2027 graduate roles.
 
-[Portfolio](https://jeremylimtingjie.vercel.app) · [LinkedIn](https://www.linkedin.com/in/jeremy-lim-ting-jie/) · [Resume](https://docs.google.com/document/d/1KFYgY5P694MgQ6BDZal4qrao9yXB5ZKP/export?format=pdf)
+[Portfolio](https://jeremylimtingjie.vercel.app) · [LinkedIn](https://www.linkedin.com/in/jeremy-lim-ting-jie/)
 
 <br>
 
