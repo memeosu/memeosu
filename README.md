@@ -37,9 +37,9 @@
     </td>
     <td width="60%" valign="top">
       <h3>FutMorning</h3>
-      A Telegram bot that sends your favourite football team's match report and highlights to you before you wake up. Breakfast in bed has never been better.
+      A Telegram bot that sends your favourite football team's match report and highlights to you before you wake up, set up in two taps from its own settings app. Breakfast in bed has never been better.
       <br><br>
-      <sub><code>Python</code> · <code>Pillow</code> · <code>Cloudflare Workers</code> · <code>D1</code> · <code>GitHub Actions</code></sub>
+      <sub><code>Python</code> · <code>Pillow</code> · <code>Cloudflare Workers</code> · <code>D1</code> · <code>Queues</code> · <code>GitHub Actions</code> · <code>Telegram Mini Apps</code></sub>
       <br><br>
       <a href="https://github.com/memeosu/FutMorning">Source code</a>
     </td>
