@@ -41,7 +41,7 @@
       <br><br>
       <sub><code>Python</code> · <code>Pillow</code> · <code>Cloudflare Workers</code> · <code>D1</code> · <code>Queues</code> · <code>GitHub Actions</code> · <code>Telegram Mini Apps</code></sub>
       <br><br>
-      <a href="https://github.com/memeosu/FutMorning">Source code</a>
+      <a href="https://t.me/FutMorningBot?start=github">Try it on Telegram</a> · <a href="https://github.com/memeosu/FutMorning">Source code</a>
     </td>
   </tr>
   <tr>
