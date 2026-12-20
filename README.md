@@ -18,7 +18,7 @@
 <table>
   <tr>
     <td width="40%" valign="top">
-      <a href="https://suited-ai.vercel.app"><img src="assets/suited.gif" alt="Suited demo: deal your friends in on Telegram, ask the hand coach about a decision, then see the engine's odds" width="100%"></a>
+      <a href="https://suited-ai.vercel.app"><img src="assets/suited.gif" alt="Suited demo: play with friends, ask the AI coach to review your hand, and see every number come from the in-house engine" width="100%"></a>
     </td>
     <td width="60%" valign="top">
       <h3>Suited</h3>
