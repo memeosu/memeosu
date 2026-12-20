@@ -18,13 +18,13 @@
 <table>
   <tr>
     <td width="40%" valign="top">
-      <a href="https://suited-ai.vercel.app"><img src="assets/suited.gif" alt="Suited demo: deal your friends in on Telegram, ask the hand coach why you lost the pot, then see the engine's odds" width="100%"></a>
+      <a href="https://suited-ai.vercel.app"><img src="assets/suited.gif" alt="Suited demo: deal your friends in on Telegram, ask the hand coach about a decision, then see the engine's odds" width="100%"></a>
     </td>
     <td width="60%" valign="top">
       <h3>Suited</h3>
-      Find out why you lost the pot. An AI coach reviews your finished hands, gets every number by running the poker engine as tools, and cites a RAG knowledge base found by hybrid BM25 and pgvector search. An eval harness measures it: unsupported citations cut from 7.4% to 0.8%, and no hidden cards leaked across 2,280 answers.
+      Every decision, explained. An AI coach reviews your finished hands, gets every number by running its own game-theory engine as tools, and cites a RAG knowledge base found by hybrid BM25 and pgvector search. An eval harness measures it: unsupported citations cut from 7.4% to 0.8%, and no hidden cards leaked across 2,280 answers.
       <br><br>
-      The same engine runs the odds calculator, hand charts and game-theory solvers, plus play-money tables against the computer or with friends through Telegram.
+      The same engine runs the odds calculator, hand charts and CFR and linear-programming solvers, plus private multiplayer tables in the browser or through Telegram.
       <br><br>
       <sub><code>TypeScript</code> · <code>Next.js</code> · <code>Python</code> · <code>FastAPI</code> · <code>PostgreSQL</code> · <code>pgvector</code> · <code>LLM tool calling</code> · <code>RAG</code></sub>
       <br><br>
